@@ -1,0 +1,9 @@
+{
+  "name": "nosana-policy-enforcement",
+  "milestone": 4,
+  "version": "0.1.0-rc.1",
+  "license": "Apache-2.0",
+  "status": "release-candidate-scaffold",
+  "release_created": false,
+  "repository_url": null
+}

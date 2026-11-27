@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Nosana Policy Control</title>
+  <link rel="stylesheet" href="/operator.css">
+</head>
+<body>
+  <main id="login-view" class="login-shell" hidden>
+    <section class="login-panel">
+      <div class="brand-mark">N<span>·</span></div>
+      <p class="eyebrow">NOSANA CONTROL PLANE</p>
+      <h1>Operator sign in</h1>
+      <p class="muted">Sign in with the operator account created for your tenant.</p>
+      <form id="login-form" class="stack-form">
+        <label>Email<input name="email" type="email" autocomplete="username" required maxlength="254"></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required maxlength="256"></label>
+        <button class="primary" type="submit">Sign in</button>
+        <p id="login-error" class="error-message" role="alert"></p>
+      </form>
+    </section>
+  </main>
+
+  <div id="app-view" class="app-shell" hidden>
+    <aside class="sidebar">
+      <div class="brand-lockup"><div class="brand-mark small">N<span>·</span></div><div><strong>Nosana</strong><small>Policy Control</small></div></div>
+      <div class="tenant-picker"><label for="tenant-select">WORKSPACE</label><select id="tenant-select"></select></div>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <button data-tab="overview" class="nav-item active">Overview</button>
+        <button data-tab="policies" class="nav-item">Active policies</button>
+        <button data-tab="incidents" class="nav-item">Recent violations</button>
+        <button data-tab="enforcement" class="nav-item">Enforcement history</button>
+        <button data-tab="workloads" class="nav-item">Workload mapping</button>
+        <button data-tab="health" class="nav-item">Integration health</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span>Control plane</span><span class="sidebar-spacer"></span><span id="mode-label" class="mode-label">DRY RUN</span></div>
+    </aside>
+
+    <section class="main-column">
+      <header class="topbar">
+        <div><p class="eyebrow">OPERATOR CONSOLE</p><h1 id="page-title">Overview</h1></div>
+        <div class="profile"><div class="profile-avatar" id="avatar">OP</div><div class="profile-meta"><strong id="operator-email">Operator</strong><small id="operator-role">viewer</small></div><button id="logout-button" class="ghost-button">Sign out</button></div>
+      </header>
+      <div id="notice" class="notice" hidden></div>
+      <section id="page-content" class="page-content" aria-live="polite"></section>
+      <footer class="footer"><span>Policy decisions are deterministic and event-driven.</span><span id="last-refreshed">Not yet refreshed</span></footer>
+    </section>
+  </div>
+  <script src="/operator.js" defer></script>
+</body>
+</html>

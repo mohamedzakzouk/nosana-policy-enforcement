@@ -1,0 +1,26 @@
+api_version: policy.nosana.example/v1
+version: 1
+rules:
+  - type: spend_threshold
+    rule_id: hourly-reserved-usdc
+    network: solana-mainnet
+    asset_id: "mint-or-contract-address-for-the-asset"
+    window_seconds: 3600
+    threshold_atomic: "50000000"
+    accounting_mode: reserved_exposure
+    pending_ttl_seconds: 900
+    action: stop_job
+
+  - type: forbidden_tool
+    rule_id: prohibit-key-export
+    tools:
+      - export_private_key
+      - disable_logging
+    action: stop_job
+
+  - type: rate_limit
+    rule_id: tool-calls-per-minute
+    event_type: tool.invoked
+    window_seconds: 60
+    max_events: 10
+    action: stop_deployment

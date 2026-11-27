@@ -1,0 +1,9 @@
+{
+  "schema_version": "1",
+  "event_id": "a7fd80e2-a7ad-4d83-9f68-f47c589a4a4b",
+  "event_type": "tool.invoked",
+  "occurred_at": "2026-11-24T09:01:00.000Z",
+  "agent_id": "agent-demo",
+  "tool_name": "export_private_key",
+  "metadata": { "fixture": true, "scenario": "forbidden-tool-demo" }
+}

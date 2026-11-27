@@ -1,0 +1,43 @@
+{
+  "name": "nosana-policy-enforcement",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Milestone 1 foundation for Nosana Policy Enforcement & Automated Incident Response",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/server.js",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "policy:validate": "tsx scripts/validate-policy.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "db:migrate:m2": "tsx scripts/migrate-m2.ts",
+    "db:migrate:m3": "tsx scripts/migrate-m3.ts",
+    "db:migrate:m4": "tsx scripts/migrate-m4.ts",
+    "m4:policy-validate": "tsx scripts/validate-policy-templates.ts",
+    "m4:event:replay": "tsx scripts/replay-event-fixture.ts",
+    "m4:operator:create": "tsx scripts/create-operator.ts",
+    "m4:sdk-build": "npm --prefix packages/nosana-agent-sdk run build"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "fastify": "^5.2.1",
+    "pg": "^8.13.1",
+    "yaml": "^2.7.0",
+    "zod": "4.6.7",
+    "@fastify/rate-limit": "^10.2.1",
+    "@nosana/kit": "2.0.23"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/pg": "^8.11.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "5.1.1"
+  }
+}

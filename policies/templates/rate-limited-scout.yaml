@@ -1,0 +1,13 @@
+api_version: policy.nosana.example/v1
+version: 1
+rules:
+  - type: rate_limit
+    rule_id: tool-calls-per-minute
+    event_type: tool.invoked
+    tool_names:
+      - search_web
+      - query_chain
+      - fetch_market_data
+    window_seconds: 60
+    max_events: 10
+    action: stop_deployment

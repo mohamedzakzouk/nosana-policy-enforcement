@@ -1,0 +1,11 @@
+{
+  "schema_version": "1",
+  "event_id": "7a7be87c-7e40-41de-842d-28c73537d4c5",
+  "event_type": "agent.heartbeat",
+  "occurred_at": "2026-11-24T08:00:00.000Z",
+  "agent_id": "agent-demo",
+  "metadata": {
+    "sequence": 1,
+    "component": "agent-runtime"
+  }
+}

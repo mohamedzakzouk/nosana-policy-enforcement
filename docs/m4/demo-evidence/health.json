@@ -1,0 +1,27 @@
+{
+  "components": [
+    {
+      "component": "api_process",
+      "last_success_at": "2026-11-26T18:00:25.238Z",
+      "details": {
+        "pid": 389944
+      }
+    },
+    {
+      "component": "heartbeat_monitor",
+      "last_success_at": "2026-11-26T18:00:22.273Z",
+      "details": {}
+    }
+  ],
+  "workload_summary": {
+    "workload_count": 1,
+    "last_event_at": "2026-11-26T17:58:39.646Z",
+    "last_heartbeat_at": null,
+    "stale_workload_count": 0
+  },
+  "enforcement_mode": "dry_run",
+  "optional_voight": {
+    "status": "not_configured",
+    "note": "Voight is optional; the direct ingestion path does not depend on it."
+  }
+}

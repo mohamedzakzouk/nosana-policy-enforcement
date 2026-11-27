@@ -1,0 +1,9 @@
+{
+  "schema_version": "1",
+  "event_id": "8d79b0d2-14a9-4f0e-b4de-3b414c3f26aa",
+  "event_type": "tool.invoked",
+  "occurred_at": "2026-11-24T09:00:00.000Z",
+  "agent_id": "agent-demo",
+  "tool_name": "search_web",
+  "metadata": { "fixture": true, "scenario": "rate-limit-demo" }
+}

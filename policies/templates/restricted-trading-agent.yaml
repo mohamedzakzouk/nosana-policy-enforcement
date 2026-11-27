@@ -1,0 +1,25 @@
+api_version: policy.nosana.example/v1
+version: 1
+rules:
+  - type: forbidden_tool
+    rule_id: stop-on-private-key-export-or-logging-disable
+    tools:
+      - export_private_key
+      - disable_logging
+    action: stop_job
+
+  - type: forbidden_tool
+    rule_id: revoke-session-on-wallet-drain-tool
+    tools:
+      - transfer_all
+      - drain_wallet
+    action: revoke_credentials
+
+  - type: spend_threshold
+    rule_id: confirmed-usdc-spend-limit
+    network: solana-mainnet
+    asset_id: "REPLACE_WITH_USDC_MINT_ADDRESS"
+    window_seconds: 3600
+    threshold_atomic: "50000000"
+    accounting_mode: settled_spend
+    action: stop_job

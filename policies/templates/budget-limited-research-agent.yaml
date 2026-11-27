@@ -1,0 +1,22 @@
+api_version: policy.nosana.example/v1
+version: 1
+rules:
+  # Warning threshold: creates a recorded flag incident but does not stop compute.
+  - type: spend_threshold
+    rule_id: hourly-spend-warning
+    network: solana-mainnet
+    asset_id: "REPLACE_WITH_USDC_MINT_ADDRESS"
+    window_seconds: 3600
+    threshold_atomic: "25000000"
+    accounting_mode: settled_spend
+    action: flag
+
+  # Hard threshold: stop the mapped job after confirmed spend exceeds this amount.
+  - type: spend_threshold
+    rule_id: hourly-spend-stop
+    network: solana-mainnet
+    asset_id: "REPLACE_WITH_USDC_MINT_ADDRESS"
+    window_seconds: 3600
+    threshold_atomic: "50000000"
+    accounting_mode: settled_spend
+    action: stop_job

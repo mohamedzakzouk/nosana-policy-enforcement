@@ -1,0 +1,16 @@
+api_version: policy.nosana.example/v1
+version: 3
+rules:
+  - type: rate_limit
+    rule_id: stop-scheduled-deployment-on-rate-breach
+    event_type: tool.invoked
+    window_seconds: 60
+    max_events: 10
+    action: stop_deployment
+
+  - type: forbidden_tool
+    rule_id: revoke-session-on-wallet-drain-tool
+    tools:
+      - transfer_all
+      - drain_wallet
+    action: revoke_credentials

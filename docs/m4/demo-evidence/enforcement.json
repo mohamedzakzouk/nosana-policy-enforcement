@@ -1,0 +1,27 @@
+{
+  "enforcement": [
+    {
+      "id": "7437a215-01e5-44ea-9119-086537e93766",
+      "action_type": "stop_job",
+      "mode": "dry_run",
+      "state": "DRY_RUN_RECORDED",
+      "provider_name": null,
+      "provider_job_address": null,
+      "provider_deployment_id": null,
+      "provider_outcome": null,
+      "provider_tx": null,
+      "provider_response": null,
+      "child_job_results": null,
+      "last_error": null,
+      "created_at": "2026-11-26T17:58:39.646Z",
+      "updated_at": "2026-11-26T17:58:39.646Z",
+      "confirmed_at": null,
+      "agent_id": "demo-agent-001",
+      "rule_id": "block-search-web",
+      "summary": "Policy demo-forbidden-search-web matched rule block-search-web for agent demo-agent-001",
+      "attempts": [],
+      "child_job_targets": [],
+      "credential_results": []
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+              policy_id               |           name            | enabled | current_version 
+--------------------------------------+---------------------------+---------+-----------------
+ 079a4d25-350d-4f64-8d47-f0b918367ae6 | demo-forbidden-search-web | t       |               1
+(1 row)
+
